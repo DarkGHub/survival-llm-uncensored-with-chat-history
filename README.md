@@ -28,7 +28,7 @@ This repository is being prepared. The app and setup instructions have not yet b
 ![Survival LLM Uncensored home screen](https://raw.githubusercontent.com/DarkGHub/survival-llm-uncensored-with-chat-history/main/home.png)
 
 ### Chat history
-![Chat history](https://raw.githubusercontent.com/DarkGHub/survival-llm-uncensored-with-chat-history/main/history.png)
+![Chat history](https://raw.githubusercontent.com/DarkGHub/survival-llm-uncensored-with-chat-history/main/history.png?v=2)
 
 ### AI models
 ![AI models](https://raw.githubusercontent.com/DarkGHub/survival-llm-uncensored-with-chat-history/main/models.png)
