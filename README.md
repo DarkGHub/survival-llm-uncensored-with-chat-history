@@ -6,6 +6,8 @@ Survival LLM Uncensored is an adaptation of Survival LLM for local, offline use.
 
 I wanted people to have access to uncensored models in an emergency, without guardrails limiting the answers they can get. I also wanted people to be able to preload information and keep a history of their conversations. In a true emergency, having to search again and wait for the LLM to process could be a safety issue. Saved chats let people revisit earlier answers.
 
+I had already been using Qwen4-35B-A3B-Uncensored-AD (Q4_K_M) and SC117's Qwen4-35B-A3B-abliterated UD (Q2_K_XL) in LM Studio. I wanted to use them in a standalone app with focused articles and information from the Survival LLM reference library.
+
 ## What it does
 
 Choose a compatible local model, search an offline reference library and read sources, add your own files, and save and reopen chats locally. Once set up with a model and reference library, it is designed to work without internet.
