@@ -21,3 +21,14 @@ Adapted by Hatfield from Survival LLM by Ronny Fernandez. Thank you to Ronny for
 ## Status
 
 This repository is being prepared. The app and setup instructions have not yet been published here.
+
+## Screenshots
+
+### Home
+![Survival LLM Uncensored home screen](https://raw.githubusercontent.com/DarkGHub/survival-llm-uncensored-with-chat-history/main/home.png)
+
+### Chat history
+![Chat history](https://raw.githubusercontent.com/DarkGHub/survival-llm-uncensored-with-chat-history/main/history.png)
+
+### AI models
+![AI models](https://raw.githubusercontent.com/DarkGHub/survival-llm-uncensored-with-chat-history/main/models.png)
